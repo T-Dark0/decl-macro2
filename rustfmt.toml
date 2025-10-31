@@ -1,0 +1,5 @@
+imports_granularity = "One"
+group_imports = "One"
+max_width = 120
+chain_width = 120
+struct_lit_width = 80
